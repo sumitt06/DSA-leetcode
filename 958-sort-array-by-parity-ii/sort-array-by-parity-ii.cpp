@@ -1,7 +1,6 @@
 class Solution {
 public:
     vector<int> sortArrayByParityII(vector<int>& nums) {
-        sort(nums.begin() , nums.end());
         vector<int> even;
         vector<int> odd;
         for(int i = 0 ; i < nums.size() ; i++) {
