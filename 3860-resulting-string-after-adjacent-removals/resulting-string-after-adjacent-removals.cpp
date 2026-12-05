@@ -1,22 +1,33 @@
 class Solution {
 public:
     string resultingString(string s) {
-        stack<char> st;
-        for (int i = 0; i < s.size(); i++) {
-            if (!st.empty() && (abs(st.top() - s[i]) == 1 ||
-                abs(st.top() - s[i]) == 25)) {
-                st.pop();
+        // stack<char> st;
+        // for (int i = 0; i < s.size(); i++) {
+        //     if (!st.empty() && (abs(st.top() - s[i]) == 1 ||
+        //         abs(st.top() - s[i]) == 25)) {
+        //         st.pop();
+        //     }
+        //     else{
+        //         st.push(s[i]);
+        //     }
+        // }
+        // string ans;
+        // while(!st.empty()) {
+        //     ans += st.top();
+        //     st.pop();
+        // }
+        // reverse(ans.begin() , ans.end());
+        // return ans;
+
+        string ans = "";
+        for(int i = 0 ; i < s.size() ; i++) {
+            if(ans != "" && (abs(ans.back() - s[i]) == 1 || abs(ans.back() - s[i]) == 25)) {
+                ans.pop_back();
             }
             else{
-                st.push(s[i]);
+                ans += s[i];
             }
         }
-        string ans;
-        while(!st.empty()) {
-            ans += st.top();
-            st.pop();
-        }
-        reverse(ans.begin() , ans.end());
         return ans;
     }
 };
