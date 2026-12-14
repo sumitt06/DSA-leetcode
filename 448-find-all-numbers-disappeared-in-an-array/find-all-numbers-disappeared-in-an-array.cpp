@@ -8,7 +8,11 @@ public:
         }
         int n = nums.size();
         for(int i = 1 ; i <= n ; i++) {
-            if(mpp.find(i) == mpp.end()) {
+            // if(mpp.find(i) == mpp.end()) {
+            //     arr.push_back(i);
+            // }
+
+            if(mpp[i] == 0) {
                 arr.push_back(i);
             }
         }
