@@ -28,7 +28,7 @@ public:
 
 
         sort(nums.begin() , nums.end());
-        int j = 1;
+        long long j = 1;
         long long sum = 0;
         for(int i = 0 ; i < nums.size() ; i++){
             if(nums[i] < j) {
@@ -39,7 +39,7 @@ public:
                 j++;
                 k--;
             }
-            j = nums[i] + 1;
+            j = nums[i] + 1LL;
             if(k == 0) {
                 return sum;
             }
